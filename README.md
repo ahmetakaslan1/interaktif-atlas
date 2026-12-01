@@ -38,6 +38,20 @@ Atlas, Expo, React Native ve TypeScript ile geliştirilmiştir. [Yazılım lisan
 
 </details>
 
+<details>
+<summary><strong>Geliştiriciler için hızlı başlangıç</strong></summary>
+
+Atlas, Expo ve React Native ile geliştirilmiş bir TypeScript uygulamasıdır. Depoyu klonladıktan sonra proje klasöründe Node.js ve npm ile şu komutları çalıştır:
+
+```sh
+npm ci
+npm run web
+```
+
+Telefonda denemek için `npm start` çalıştır. Telefon ve bilgisayar aynı Wi-Fi ağındayken QR kodunu uyumlu bir Expo Go sürümüyle aç.
+
+</details>
+
 ---
 
 ## Ben Yaptım
