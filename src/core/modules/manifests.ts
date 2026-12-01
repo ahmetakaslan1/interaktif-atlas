@@ -1,0 +1,11 @@
+export { default as maps } from '../../modules/maps/manifest';
+export { default as history } from '../../modules/history/manifest';
+export { default as space } from '../../modules/space/manifest';
+export {default as scale} from '../../modules/scale/manifest';
+export {default as world} from '../../modules/world/manifest';
+export {default as elements} from '../../modules/elements/manifest';
+export {default as geology} from '../../modules/geology/manifest';
+export {default as personal} from '../../modules/personal/manifest';
+export { default as wildlife } from '../../modules/wildlife/manifest';
+export { default as worldmap } from '../../modules/world/mapManifest';
+export * from './mapToolManifests';

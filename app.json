@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Atlas",
+    "slug": "turkiye-atlasi",
+    "scheme": "atlas",
+    "version": "1.0.1",
+    "orientation": "default",
+    "plugins": [
+      "expo-router",
+      "expo-sharing"
+    ],
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Bulunduğunuz ili haritada göstermek için konumunuz kullanılır."
+      }
+    },
+    "android": {
+      "package": "com.atlas.turkiyeatlasi",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
